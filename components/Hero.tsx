@@ -20,7 +20,7 @@ const Hero = () => {
           <div className="w-full lg:w-1/2 px-4">
             <div className="text-white text-center lg:text-left">
               <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-4">
-                Let’s Horizon
+                Lets Horizon
               </h1>
               <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-8">
                 <span className="text-green-400">Robotics </span>
